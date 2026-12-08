@@ -29,6 +29,9 @@
     'common.email': { zh: '邮箱', en: 'Email' },
     'common.wechat': { zh: '微信同号', en: 'Phone / WeChat' },
     'common.consultModel': { zh: '咨询此型号', en: 'Enquire this model' },
+    'common.downloadSpec': { zh: '下载规格书', en: 'Download datasheet' },
+    'common.downloadSpecAria': { zh: '下载该型号 PDF 规格书', en: 'Download the PDF datasheet for this model' },
+    'common.specLangNote': { zh: '规格书随当前界面语言提供中文 / 英文版本', en: 'Datasheets follow the current interface language (CN / EN)' },
     'common.models': { zh: '个常用型号', en: 'model configurations' },
     'common.showing': { zh: '显示', en: 'Showing' },
     'common.frequency': { zh: '频率', en: 'Frequency' },
@@ -118,7 +121,7 @@
     'products.eyebrow': { zh: 'PRODUCT CENTER / MODEL MATRIX', en: 'PRODUCT CENTER / MODEL MATRIX' },
     'products.title1': { zh: '产品中心', en: 'Product Center' },
     'products.title2': { zh: '从型号到系统，快速定位', en: 'Find the right model, then scale to a system' },
-    'products.intro': { zh: '四大产品形态、58 个常用型号配置。按频段、功率和结构快速筛选，也可直接联系工程团队获取选型建议。', en: 'Four product forms and 58 commonly configured models. Search by frequency, power or form factor, or speak directly with our engineering team.' },
+    'products.intro': { zh: '四大产品形态、67 个常用型号配置。按频段、功率和结构快速筛选，也可直接联系工程团队获取选型建议。', en: 'Four product forms and 67 commonly configured models. Search by frequency, power or form factor, or speak directly with our engineering team.' },
     'products.stat1': { zh: '产品形态', en: 'Product forms' },
     'products.stat2': { zh: '常用型号', en: 'Model configurations' },
     'products.stat3': { zh: '频率覆盖', en: 'Frequency range' },
@@ -131,7 +134,7 @@
     'products.chapterCabinet': { zh: '面向多通道、多频段和集中式系统，集成机柜级功率放大、配电、散热、监控及射频分配与合成能力。', en: 'Cabinet-level amplification, power distribution, cooling, monitoring and RF combining for multi-channel, multi-band and centralized systems.' },
     'products.chapterLna': { zh: '面向微弱信号接收链路，提供低噪声、高增益、宽带低噪放模块，可按项目配置接口、供电与监测方式。', en: 'Low-noise, high-gain wideband LNAs for weak-signal receive chains, with configurable interfaces, power and monitoring.' },
     'products.modelTitle': { zh: '可选型号 / MODEL MATRIX', en: 'AVAILABLE MODELS / MODEL MATRIX' },
-    'products.modelNote': { zh: '以上为常用配置，具体指标以对应产品规格书为准。支持按项目定制频段、功率、增益、接口、供电与结构。', en: 'Common configurations shown. Refer to the datasheet for final specifications. Frequency, power, gain, I/O, power supply and mechanics can be customized.' },
+    'products.modelNote': { zh: '以上为常用配置，具体指标以对应产品规格书为准。带“下载规格书”按钮的型号可直接获取中文 / 英文 PDF 版本；频段、功率、增益、接口、供电与结构支持按项目定制。', en: 'Common configurations shown; refer to the datasheet for final specifications. Models with a “Download datasheet” button provide the PDF in both Chinese and English. Frequency, power, gain, I/O, power supply and mechanics can be customized.' },
 
     'about.eyebrow': { zh: 'ABOUT ZYPA / ENGINEERING COMPANY', en: 'ABOUT ZYPA / ENGINEERING COMPANY' },
     'about.title1': { zh: '由工程师创立，', en: 'Founded by engineers,' },
@@ -223,19 +226,28 @@
 
   const models = {
     module: [
+      ['ZYPA20M1G100W-MK', '0.02–1 GHz', '100 W', '50 dB'],
+      ['ZYPA300M3G100W-MK', '0.3–3 GHz', '100 W', '50 dB'],
       ['ZYPA500M3G100W-MK', '0.5–3 GHz', '100 W', '50 dB'],
       ['ZYPA700M6G50W-MK', '0.7–6 GHz', '50 W', '48 dB'],
+      ['ZYPA700M6200M100W-MK', '0.7–6.2 GHz', '100 W', '50 dB'],
       ['ZYPA1G6G50W-MK', '1–6 GHz', '50 W', '48 dB'],
       ['ZYPA1G6G100W-MK', '1–6 GHz', '100 W', '50 dB'],
       ['ZYPA2400M2500M500W-MK', '2.4–2.5 GHz', '500 W', '55 dB'],
       ['ZYPA2G6G50W-MK', '2–6 GHz', '50 W', '48 dB'],
       ['ZYPA2G6G100W-MK', '2–6 GHz', '100 W', '50 dB'],
+      ['ZYPA2G6G120W-MK', '2–6 GHz', '120 W', '52 dB'],
+      ['ZYPA2G6200M300W-MK', '2–6.2 GHz', '300 W', '55 dB'],
       ['ZYPA2G8G50W-MK', '2–8 GHz', '50 W', '48 dB'],
       ['ZYPA2G18G50W-MK', '2–18 GHz', '50 W', '48 dB'],
       ['ZYPA5700M5900M200W-MK', '5.7–5.9 GHz', '200 W', '53 dB'],
       ['ZYPA6G18G50W-MK', '6–18 GHz', '50 W', '48 dB'],
+      ['ZYPA6G18G100W-MK', '6–18 GHz', '100 W', '50 dB'],
+      ['ZYPA7G13G100W-MK', '7–13 GHz', '100 W', '50 dB'],
       ['ZYPA8G12G100W-MK', '8–12 GHz', '100 W', '50 dB'],
+      ['ZYPA10700M12700M100W-MK', '10.7–12.7 GHz', '100 W', '50 dB'],
       ['ZYPA13G14500M300W-MK', '13–14.5 GHz', '300 W', '55 dB'],
+      ['ZYPA14G14500M250W-MK', '14–14.5 GHz', '250 W', '55 dB'],
       ['ZYPA18G26500M50W-MK', '18–26.5 GHz', '50 W', '48 dB'],
       ['ZYPA18G40G50W-MK', '18–40 GHz', '50 W', '48 dB'],
       ['ZYPA26500M40G50W-MK', '26.5–40 GHz', '50 W', '50 dB']
@@ -290,6 +302,22 @@
     ]
   };
 
+  // 已发布规格书（PDF）的型号清单：文件名与型号一致，中文版与英文版分别存放。
+  // 型号出现在此集合中时，卡片右侧显示“下载规格书”按钮，并按当前界面语言选择对应文件。
+  const specSheets = new Set([
+    'ZYPA20M1G100W-MK',
+    'ZYPA300M3G100W-MK',
+    'ZYPA700M6200M100W-MK',
+    'ZYPA2G6G120W-MK',
+    'ZYPA2G6200M300W-MK',
+    'ZYPA6G18G100W-MK',
+    'ZYPA7G13G100W-MK',
+    'ZYPA10700M12700M100W-MK',
+    'ZYPA14G14500M250W-MK'
+  ]);
+
+  const specPath = (code) => 'downloads/spec/' + (lang === 'zh' ? 'zh' : 'en') + '/' + code + '.pdf';
+
   let lang = root.dataset.lang || 'zh';
   let theme = root.dataset.theme || 'dark';
   let toastTimer;
@@ -328,6 +356,12 @@
         const subject = encodeURIComponent((lang === 'zh' ? '型号咨询：' : 'Model enquiry: ') + code);
         const search = row.join(' ').toLowerCase();
         const noiseBlock = isLna ? '<div><span>' + tr('common.noise') + '</span><strong>' + noise + '</strong></div>' : '';
+        const download = specSheets.has(code)
+          ? '<a class="model-download" href="' + specPath(code) + '" download="' + code + (lang === 'zh' ? '-CN' : '-EN') + '.pdf" title="' + tr('common.downloadSpecAria') + '" aria-label="' + tr('common.downloadSpecAria') + '">' +
+              '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v11m0 0 4.2-4.2M12 14l-4.2-4.2M4.5 17.5v1.8A1.7 1.7 0 0 0 6.2 21h11.6a1.7 1.7 0 0 0 1.7-1.7v-1.8"/></svg>' +
+              '<span>' + tr('common.downloadSpec') + '</span><i>PDF</i>' +
+            '</a>'
+          : '';
         return '<article class="model-card" data-model-card data-search="' + search + '">' +
           '<div class="model-code">' + code + '</div>' +
           '<div class="model-specs' + (isLna ? ' lna' : '') + '">' +
@@ -336,7 +370,10 @@
             '<div><span>' + tr('common.gain') + '</span><strong>' + gain + '</strong></div>' +
             noiseBlock +
           '</div>' +
-          '<a class="model-link" href="mailto:lwhwdmdc@gmail.com?subject=' + subject + '">' + tr('common.consultModel') + '</a>' +
+          '<div class="model-foot">' +
+            '<a class="model-link" href="mailto:lwhwdmdc@gmail.com?subject=' + subject + '">' + tr('common.consultModel') + '</a>' +
+            download +
+          '</div>' +
         '</article>';
       }).join('');
       grid.innerHTML = cards;
